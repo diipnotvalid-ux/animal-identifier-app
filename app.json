@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "WildLens",
+    "slug": "wildlens",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D1117"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.wildlens",
+      "infoPlist": {
+        "NSCameraUsageDescription": "WildLens uses the camera to photograph animals for identification.",
+        "NSPhotoLibraryUsageDescription": "WildLens accesses your photo library to upload animal images for identification.",
+        "NSLocationWhenInUseUsageDescription": "WildLens can optionally tag where you spotted each animal."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D1117"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-image-picker",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "WildLens can optionally record where you spotted an animal."
+        }
+      ]
+    ]
+  }
+}
